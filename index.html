@@ -1,0 +1,9 @@
+val aiNumber = (1..100).random()
+
+fun checkGuess(guess: Int): String {
+    return when {
+        guess < aiNumber -> "Terlalu kecil!"
+        guess > aiNumber -> "Terlalu besar!"
+        else -> "Benar! 🎉"
+    }
+}
